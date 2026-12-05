@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Decimen Optical Transfer v0.6.0-v17 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer -->
+<!-- Decimen Optical Transfer v0.6.0-v18 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer -->
 <html lang="ru" data-i18n-static="ru">
   <head>
     <meta charset="UTF-8" />
@@ -9,10 +9,10 @@
     <link rel="canonical" href="https://wattskitian.github.io/my-dec/ru/send/" />
     <link rel="icon" href="../../decimen_logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
-    <script type="module" crossorigin src="../../assets/send-DkXpQN-T.js"></script>
-    <link rel="modulepreload" crossorigin href="../../assets/dialog-BkceQuKj.js">
-    <link rel="modulepreload" crossorigin href="../../assets/share-dialog-DC1tpIsQ.js">
-    <link rel="modulepreload" crossorigin href="../../assets/wake-lock-CVgUIZtd.js">
+    <script type="module" crossorigin src="../../assets/send-CzupwNYo.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/dialog-Cf8-gazE.js">
+    <link rel="modulepreload" crossorigin href="../../assets/share-dialog-BXZxMWEk.js">
+    <link rel="modulepreload" crossorigin href="../../assets/wake-lock-DCiPbd9F.js">
     <link rel="stylesheet" crossorigin href="../../assets/dialog-BR2VmOTT.css">
   <link rel="manifest" href="../../manifest.ru.webmanifest">    <link rel="alternate" hreflang="en" href="https://wattskitian.github.io/my-dec/send/" />
     <link rel="alternate" hreflang="es" href="https://wattskitian.github.io/my-dec/es/send/" />
@@ -37,7 +37,7 @@
     </header>
     <main class="send-shell">
       <section class="tool-intro">
-        <p class="eyebrow"><span>Экран → камера</span> <span class="version-pill">v17 对准极速版</span> <button id="force-update" class="update-btn" type="button">↻ 更新</button></p>
+        <p class="eyebrow"><span>Экран → камера</span> <span class="version-pill">v18 四码满速版</span> <button id="force-update" class="update-btn" type="button">↻ 更新</button></p>
         <h1 id="tool-title">Отправить файл</h1>
         <p>Данные не покидают ваше устройство, пока вы не отсканируете их приёмником.</p>
       </section>
@@ -79,15 +79,15 @@
       <div class="preset-bar" id="preset-bar">
         <div class="preset-buttons">
           <button type="button" class="preset-btn active" data-preset="4-grid">🔥 4码主力 (默认 · 2×2 V32 · ~145KB/s)</button>
-          <button type="button" class="preset-btn" data-preset="4-easy">⚡ 4码稳锁 (大颗粒 · 2×2 V27 · ~115KB/s)</button>
-          <button type="button" class="preset-btn" data-preset="2-wide">🚀 2码高速 (2×1 V40 · ~115KB/s)</button>
-          <button type="button" class="preset-btn" data-preset="1-easy">🛡️ 1码单发 (远距上限 ~58KB/s)</button>
+          <button type="button" class="preset-btn" data-preset="4-max">💥 4码满配 (全屏近距 · 2×2 V40 · ~215KB/s)</button>
+          <button type="button" class="preset-btn" data-preset="4-easy">⚡ 4码大格 (远距稳锁 · 2×2 V27 · ~115KB/s)</button>
+          <button type="button" class="preset-btn" data-preset="1-easy">🛡️ 1码单发 (单码上限 ~58KB/s)</button>
         </div>
         <div class="preset-buttons">
           <button type="button" class="preset-btn" id="calib-btn">🎯 静止校准码（先调平行再发）</button>
           <button type="button" class="preset-btn" id="fullscreen-btn">⛶ 全屏放大二维码</button>
         </div>
-        <span class="preset-hz" id="preset-hz">v17 对准极速版 · 先点「静止校准码」看手机绿色平行提示，再点「全屏放大」开传稳超 120 KB/s</span>
+        <span class="preset-hz" id="preset-hz">v18 四码满速版 · 已修复 iOS 4核并发与 1920 高清采集（四码清晰度翻倍）· 点全屏开传稳超 140 KB/s</span>
       </div>
 
       <div class="chunk-controls" id="chunk-controls" hidden>
@@ -224,7 +224,7 @@
     <footer class="site-footer">
       <span class="footer-id">
         <span>Decimen Optical Transfer</span>
-        <span>v0.6.0-v17 · build 5301fc2-dirty · © 2026 Evan Crawley (Bash Alarmist) · <a href="https://github.com/bashalarmistalt/decimen-optical-transfer/blob/main/LICENSE">AGPL-3.0-or-later</a> · <a class="support-link" href="https://buymeacoffee.com/bashalarmist" target="_blank" rel="noopener noreferrer">♥ поддержать</a></span>
+        <span>v0.6.0-v18 · build 5301fc2-dirty · © 2026 Evan Crawley (Bash Alarmist) · <a href="https://github.com/bashalarmistalt/decimen-optical-transfer/blob/main/LICENSE">AGPL-3.0-or-later</a> · <a class="support-link" href="https://buymeacoffee.com/bashalarmist" target="_blank" rel="noopener noreferrer">♥ поддержать</a></span>
       </span>
       <nav class="footer-links" aria-label="Ссылки проекта">
         <a href="https://github.com/bashalarmistalt/decimen-optical-transfer">GitHub</a>
