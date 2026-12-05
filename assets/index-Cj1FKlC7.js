@@ -1,0 +1,2 @@
+/*! Decimen Optical Transfer v0.6.0-v13 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer */
+import{i as e}from"./dialog-Dkd0UtBE.js";import{w as i}from"./share-dialog-B78j4p3A.js";await e();document.getElementById("share-open").addEventListener("click",i());
