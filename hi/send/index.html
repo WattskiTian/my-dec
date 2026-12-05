@@ -9,11 +9,11 @@
     <link rel="canonical" href="https://wattskitian.github.io/my-dec/hi/send/" />
     <link rel="icon" href="../../decimen_logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
-    <script type="module" crossorigin src="../../assets/send-BszWtySn.js"></script>
-    <link rel="modulepreload" crossorigin href="../../assets/dialog-CkKjuMvA.js">
-    <link rel="modulepreload" crossorigin href="../../assets/share-dialog-CBa-S1wV.js">
-    <link rel="modulepreload" crossorigin href="../../assets/wake-lock-1x1QH9zw.js">
-    <link rel="stylesheet" crossorigin href="../../assets/dialog-DpLgjnee.css">
+    <script type="module" crossorigin src="../../assets/send-BAvISeR5.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/dialog-D6oAK7RY.js">
+    <link rel="modulepreload" crossorigin href="../../assets/share-dialog-Cephfsmh.js">
+    <link rel="modulepreload" crossorigin href="../../assets/wake-lock-CXNRkAUd.js">
+    <link rel="stylesheet" crossorigin href="../../assets/dialog-BaE1oq7i.css">
   <link rel="manifest" href="../../manifest.hi.webmanifest">    <link rel="alternate" hreflang="en" href="https://wattskitian.github.io/my-dec/send/" />
     <link rel="alternate" hreflang="es" href="https://wattskitian.github.io/my-dec/es/send/" />
     <link rel="alternate" hreflang="pt-BR" href="https://wattskitian.github.io/my-dec/pt-br/send/" />
@@ -76,6 +76,16 @@
         <button id="send-snippet" type="button">टेक्स्ट स्ट्रीम शुरू करें</button>
       </div>
 
+      <div class="preset-bar" id="preset-bar">
+        <div class="preset-buttons">
+          <button type="button" class="preset-btn" data-preset="4-fast">⚡ 4码稳健 (推荐)</button>
+          <button type="button" class="preset-btn" data-preset="2-wide">🎯 2码横排</button>
+          <button type="button" class="preset-btn" data-preset="1-safe">📱 单码万能</button>
+          <button type="button" class="preset-btn" data-preset="4-max">🚀 4码极限 (贴近/1920)</button>
+        </div>
+        <span class="preset-hz" id="preset-hz">Detecting screen Hz…</span>
+      </div>
+
       <div class="chunk-controls" id="chunk-controls" hidden>
         <div class="chunk-bar-head">
           <strong id="chunk-label">Chunk 1 / 1</strong>
@@ -99,7 +109,7 @@
             </select>
           </label>
         </div>
-        <p class="chunk-tip">Streaming 4 MB chunks · unlimited size · resume-ready (fullscreen: → / Space = next, ← = prev)</p>
+        <p class="chunk-tip">Streaming 1 MB chunks · unlimited size · resume-ready (fullscreen: → / Space = next, ← = prev)</p>
       </div>
 
       <div class="stage" id="stage" hidden><canvas id="qr" width="16" height="16"></canvas></div>
