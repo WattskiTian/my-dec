@@ -10,10 +10,10 @@
     <link rel="canonical" href="https://wattskitian.github.io/my-dec/receive/" />
     <link rel="icon" href="../decimen_logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-    <script type="module" crossorigin src="../assets/receive-CB3Y0IIe.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/dialog-DeHIeO_k.js">
-    <link rel="modulepreload" crossorigin href="../assets/wake-lock-D6INxrKN.js">
-    <link rel="stylesheet" crossorigin href="../assets/dialog-CC4Pm_aa.css">
+    <script type="module" crossorigin src="../assets/receive-LUn0stxL.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/dialog-CkKjuMvA.js">
+    <link rel="modulepreload" crossorigin href="../assets/wake-lock-1x1QH9zw.js">
+    <link rel="stylesheet" crossorigin href="../assets/dialog-DpLgjnee.css">
   <link rel="manifest" href="../manifest.webmanifest">    <link rel="alternate" hreflang="en" href="https://wattskitian.github.io/my-dec/receive/" />
     <link rel="alternate" hreflang="es" href="https://wattskitian.github.io/my-dec/es/receive/" />
     <link rel="alternate" hreflang="pt-BR" href="https://wattskitian.github.io/my-dec/pt-br/receive/" />
@@ -45,6 +45,13 @@
           <div class="hint status-line" id="stats">Ready to scan a file or text stream</div>
         </div>
         <button id="start">Start camera</button>
+        <div class="resume-banner" id="resume-banner" hidden>
+          <div class="resume-banner-copy">
+            <strong id="resume-title"></strong>
+            <span id="resume-detail"></span>
+          </div>
+          <button id="resume-clear" class="secondary-button resume-clear-btn" type="button">Clear</button>
+        </div>
         <!-- The zone exists so the toast can hang just above the camera box:
              .preview clips its children (overflow: hidden), this doesn't. -->
         <div class="preview-zone" id="preview" style="display: none">
@@ -75,6 +82,14 @@
               ><div id="bar"></div></div>
             </div>
           </div>
+        </div>
+        <div class="chunk-hud" id="chunk-hud" hidden>
+          <div class="chunk-hud-head">
+            <strong id="chunk-hud-title"></strong>
+            <span id="chunk-hud-rate"></span>
+          </div>
+          <div class="chunk-hud-missing" id="chunk-hud-missing"></div>
+          <div class="chunk-grid-bar" id="chunk-grid-bar"></div>
         </div>
         <div id="result"></div>
         <dialog class="help-dialog" id="no-signal-dialog" aria-labelledby="no-signal-title">
