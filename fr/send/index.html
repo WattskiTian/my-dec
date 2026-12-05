@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Decimen Optical Transfer v0.6.0-v9 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer -->
+<!-- Decimen Optical Transfer v0.6.0-v10 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer -->
 <html lang="fr" data-i18n-static="fr">
   <head>
     <meta charset="UTF-8" />
@@ -9,10 +9,10 @@
     <link rel="canonical" href="https://wattskitian.github.io/my-dec/fr/send/" />
     <link rel="icon" href="../../decimen_logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
-    <script type="module" crossorigin src="../../assets/send-CEpnWXH0.js"></script>
+    <script type="module" crossorigin src="../../assets/send-Dmi66ABm.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/dialog-XcnlM7Rv.js">
-    <link rel="modulepreload" crossorigin href="../../assets/wake-lock-CiC_I6ZO.js">
     <link rel="modulepreload" crossorigin href="../../assets/share-dialog-CO3iCbgL.js">
+    <link rel="modulepreload" crossorigin href="../../assets/wake-lock-ddIUewb5.js">
     <link rel="stylesheet" crossorigin href="../../assets/dialog-Bqmilh_U.css">
   <link rel="manifest" href="../../manifest.fr.webmanifest">    <link rel="alternate" hreflang="en" href="https://wattskitian.github.io/my-dec/send/" />
     <link rel="alternate" hreflang="es" href="https://wattskitian.github.io/my-dec/es/send/" />
@@ -37,7 +37,7 @@
     </header>
     <main class="send-shell">
       <section class="tool-intro">
-        <p class="eyebrow"><span>Écran → caméra</span> <span class="version-pill">Turbo v9</span></p>
+        <p class="eyebrow"><span>Écran → caméra</span> <span class="version-pill">Turbo v10</span></p>
         <h1 id="tool-title">Envoyer un fichier</h1>
         <p>Rien ne quitte votre appareil tant que vous ne scannez pas l’écran avec un récepteur.</p>
       </section>
@@ -78,12 +78,11 @@
 
       <div class="preset-bar" id="preset-bar">
         <div class="preset-buttons">
-          <button type="button" class="preset-btn active" data-preset="rgb-fast">🌈 彩码极速 1×RGB (默认 · 40fps)</button>
-          <button type="button" class="preset-btn" data-preset="rgb-max">🚀 彩码冲顶 1×RGB (V40 · 40fps)</button>
-          <button type="button" class="preset-btn" data-preset="rgb-easy">🛡️ 彩码稳锁 1×RGB (远距易扫)</button>
-          <button type="button" class="preset-btn" data-preset="mono-fast">⚡ 经典黑白 1码</button>
+          <button type="button" class="preset-btn active" data-preset="1-fast">⚡ 1码稳速 (默认 · 40fps)</button>
+          <button type="button" class="preset-btn" data-preset="2-wide">🚀 2码横排 (横拿手机 · 40fps)</button>
+          <button type="button" class="preset-btn" data-preset="4-grid">🔥 4码极速 (全屏 · 40fps)</button>
         </div>
-        <span class="preset-hz" id="preset-hz">Turbo v9 · 彩码 3通道自动校准 · 6.8 KB/帧 · 40 fps 精准对齐 120Hz 屏</span>
+        <span class="preset-hz" id="preset-hz">Turbo v10 · 纯黑白高稳版 · 40 fps 精准对齐 120Hz 屏（抗拖影满帧捕获）· 点二维码可全屏</span>
       </div>
 
       <div class="chunk-controls" id="chunk-controls" hidden>
@@ -133,12 +132,6 @@
             <span>disposition</span>
             <select id="cfg-grid">
               <option value="1" selected>1 code</option><option value="2">2 codes (1×2)</option><option value="4">4 codes (2×2)</option><option value="6">6 codes (2×3)</option><option value="8">8 codes (4×2)</option><option value="9">9 codes (3×3)</option><option value="12">12 codes (4×3)</option>
-            </select>
-          </label>
-          <label>
-            <span>color mode</span>
-            <select id="cfg-color">
-              <option value="rgb" selected>RGB 3-Channel (3×)</option><option value="mono">Monochrome (B&amp;W)</option>
             </select>
           </label>
           <label>
@@ -226,7 +219,7 @@
     <footer class="site-footer">
       <span class="footer-id">
         <span>Decimen Optical Transfer</span>
-        <span>v0.6.0-v9 · build 5301fc2-dirty · © 2026 Evan Crawley (Bash Alarmist) · <a href="https://github.com/bashalarmistalt/decimen-optical-transfer/blob/main/LICENSE">AGPL-3.0-or-later</a> · <a class="support-link" href="https://buymeacoffee.com/bashalarmist" target="_blank" rel="noopener noreferrer">♥ soutenir</a></span>
+        <span>v0.6.0-v10 · build 5301fc2-dirty · © 2026 Evan Crawley (Bash Alarmist) · <a href="https://github.com/bashalarmistalt/decimen-optical-transfer/blob/main/LICENSE">AGPL-3.0-or-later</a> · <a class="support-link" href="https://buymeacoffee.com/bashalarmist" target="_blank" rel="noopener noreferrer">♥ soutenir</a></span>
       </span>
       <nav class="footer-links" aria-label="Liens du projet">
         <a href="https://github.com/bashalarmistalt/decimen-optical-transfer">GitHub</a>
