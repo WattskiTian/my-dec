@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Decimen Optical Transfer v0.6.0-v13 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer -->
+<!-- Decimen Optical Transfer v0.6.0-v14 — https://decimen.app — (c) 2026 Evan Crawley (Bash Alarmist) — SPDX-License-Identifier: AGPL-3.0-or-later — portions MIT: (c) 2026 Steve Dakh; Emscripten (see NOTICE) — Source: https://github.com/bashalarmistalt/decimen-optical-transfer -->
 <html lang="en" data-i18n-static="en">
   <head>
     <meta charset="UTF-8" />
@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://wattskitian.github.io/my-dec/send/" />
     <link rel="icon" href="../decimen_logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-    <script type="module" crossorigin src="../assets/send-DocIFVHY.js"></script>
+    <script type="module" crossorigin src="../assets/send-BnVF6149.js"></script>
     <link rel="modulepreload" crossorigin href="../assets/dialog-Dkd0UtBE.js">
     <link rel="modulepreload" crossorigin href="../assets/share-dialog-B78j4p3A.js">
     <link rel="modulepreload" crossorigin href="../assets/wake-lock-CSr4FLip.js">
@@ -37,7 +37,7 @@
     </header>
     <main class="send-shell">
       <section class="tool-intro">
-        <p class="eyebrow"><span>Screen → camera</span> <span class="version-pill">Turbo v13</span> <button id="force-update" class="update-btn" type="button">↻ 更新</button></p>
+        <p class="eyebrow"><span>Screen → camera</span> <span class="version-pill">Turbo v14</span> <button id="force-update" class="update-btn" type="button">↻ 更新</button></p>
         <h1 id="tool-title">Send a file</h1>
         <p>Nothing leaves your device until you scan with a receiver.</p>
       </section>
@@ -83,7 +83,7 @@
           <button type="button" class="preset-btn" data-preset="2-wide">🚀 2码横排 (横拿 · 55fps)</button>
           <button type="button" class="preset-btn" data-preset="4-grid">🔥 4码极速 (全屏 · 55fps)</button>
         </div>
-        <span class="preset-hz" id="preset-hz">Turbo v13 · 消除后半程降速 + 1MB 切片秒级落盘 + 手机首帧即显总进度 · 点二维码可全屏</span>
+        <span class="preset-hz" id="preset-hz">Turbo v14 · 0.2s 移动秒跟 + 稳收轮播防半片堆积 + 内存硬上限保护 · 点二维码可全屏</span>
       </div>
 
       <div class="chunk-controls" id="chunk-controls" hidden>
@@ -101,13 +101,13 @@
           <button id="chunk-jump-btn" class="secondary-button chunk-nav-btn" type="button">跳转</button>
           <label class="chunk-pace-wrap">
             <select id="cfg-chunk-pace" aria-label="Chunk advance mode">
-              <option value="4" selected>Auto 4× 轮播 (默认)</option>
-              <option value="6">Auto 6× 慢速稳妥</option>
-              <option value="0">Manual 固定单发</option>
+              <option value="7" selected>Auto 7× 稳收轮播 (默认·约45s/片)</option>
+              <option value="4">Auto 4× 快速轮播 (约26s/片)</option>
+              <option value="0">Manual 手动切 (听“嘀”按空格)</option>
             </select>
           </label>
         </div>
-        <p class="chunk-tip">&gt;4 MB 文件自动按 1 MB 切片无限循环轮播；总接收进度请看手机端卡片（听到手机“嘀”声也可按 空格 / → 立即切下一片）</p>
+        <p class="chunk-tip">&gt;4 MB 自动按 1 MB 切片；默认每片播够约 45s 确保单片收完落盘再切（守在电脑旁也可听到手机“嘀”声直接按 空格 秒切下一片）</p>
       </div>
 
       <div class="stage" id="stage" hidden><canvas id="qr" width="16" height="16"></canvas></div>
@@ -225,7 +225,7 @@
     <footer class="site-footer">
       <span class="footer-id">
         <span>Decimen Optical Transfer</span>
-        <span>v0.6.0-v13 · build 5301fc2-dirty · © 2026 Evan Crawley (Bash Alarmist) · <a href="https://github.com/bashalarmistalt/decimen-optical-transfer/blob/main/LICENSE">AGPL-3.0-or-later</a> · <a class="support-link" href="https://buymeacoffee.com/bashalarmist" target="_blank" rel="noopener noreferrer">♥ support</a></span>
+        <span>v0.6.0-v14 · build 5301fc2-dirty · © 2026 Evan Crawley (Bash Alarmist) · <a href="https://github.com/bashalarmistalt/decimen-optical-transfer/blob/main/LICENSE">AGPL-3.0-or-later</a> · <a class="support-link" href="https://buymeacoffee.com/bashalarmist" target="_blank" rel="noopener noreferrer">♥ support</a></span>
       </span>
       <nav class="footer-links" aria-label="Project links">
         <a href="https://github.com/bashalarmistalt/decimen-optical-transfer">GitHub</a>
